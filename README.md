@@ -1,30 +1,28 @@
+markdown
 <!-- ANIMATED CYBERSECURITY HEADER BANNER -->
 <div align="center">
-  <img src="https://vercel.app" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:003b00,100:00ff41&height=200&section=header&text=ANAS%40SOC-ANALYST&fontSize=42&fontColor=00ff41&animation=twinkling&fontAlignY=35&desc=SOC%20Tier%201%20%7C%20Cybersecurity%20%26%20CS%20Student&descAlignY=58&descSize=18" width="100%" />
 </div>
 
 <!-- ANIMATED TYPING TERMINAL PROMPT -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://demolab.com..." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=root%40AnasAbdelraoof128:~%24+whoami;SOC+T1+Analyst+%7C+Threat+Hunting+%7C+SIEM+Monitoring;CS+Student+%40+AUFS+%7C+Linux+%26+Network+Security;Status%3A+Monitoring+logs+%26+hunting+anomalies..." alt="Typing SVG" />
   </a>
 </div>
 
 <!-- SOCIAL & PROFILE BADGES -->
 <div align="center">
+  <a href="https://www.linkedin.com/in/anas-abdelraoof-8a47a5371">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:anasabdelraoof128@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
   <a href="https://tryhackme.com">
-    <img src="https://shields.io" />
+    <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=88CC14" alt="TryHackMe" />
   </a>
-  <a href="https://hackthebox.com">
-    <img src="https://shields.io" />
-  </a>
-  <a href="https://linkedin.com">
-    <img src="https://shields.io" />
-  </a>
-  <a href="mailto:your.email@domain.com">
-    <img src="https://shields.io" />
-  </a>
-  <img src="https://komarev.com" />
+  <img src="https://komarev.com/ghpvc/?username=AnasAbdelraoof128&label=PROFILE%20VIEWS&color=00ff41&style=for-the-badge" alt="Profile Views" />
 </div>
 
 <br />
@@ -33,106 +31,81 @@
 ### ⚡ `cat /etc/operator_profile.diff`
 
 ```diff
-+ [OPERATIONAL STATUS] : ONLINE & ACTIVE
-+ [PRIMARY DOMAIN]     : Offensive Security, Network Defense & Threat Hunting
++ [OPERATIONAL STATUS] : ONLINE & ACTIVE (SOC TIER 1)
++ [PRIMARY DOMAIN]     : Threat Detection, Log Analysis & Incident Response
 + [ENVIRONMENTS]       : Kali Linux | Arch Linux | Windows Active Directory
-- [VULNERABILITIES]    : 0 Criticals Remaining (Patched & Hardened)
-! [CURRENT OBJECTIVE]  : Automating recon pipelines & solving CTF challenges
+- [ALERT BACKLOG]      : 0 False Positives Uninvestigated
+! [CURRENT OBJECTIVE]  : Building detection rules & automating security workflows
+Use code with caution.
+
+🛠️ ls -la /opt/cyber_arsenal/
+
+
+🔵 Defensive, SIEM & Network Monitoring
+
+
+
+
+
+🔴 Offensive & Security Assessment
+
+
+
+
+
+🟢 Scripting & Development
+
+
+
+
+
+📂 tree ./featured_operations (Click to Expand)
+
+
+  🛡️ [01] SOC Detection Rules & Incident Playbooks
+  
+
+  
+    Focus: SIEM Alert Triage, Log Correlation, Threat Hunting
+
+    Summary: Custom detection logic and investigation workflows for brute-force attempts, lateral movement, and anomalous network traffic.
+
+    🔗 View Repositories
+  
+
+  🔓 [02] Automated Recon & Network Scanner
+  
+
+  
+    Tech Stack: Python, Nmap, Bash
+
+    Summary: Automated enumeration scripts designed to map open ports, identify running services, and flag misconfigurations.
+
+    🔗 View Repositories
+  
+
+  🚩 [03] CTF Writeups & Security Labs
+  
+
+  
+    Platforms: TryHackMe, CyberTalents
+
+    Summary: Walkthroughs covering privilege escalation, packet analysis, cryptography, and web exploitation.
+
+    🔗 View Repositories
+  
+
+📊 ./monitor_telemetry.sh
+
+
+  
+  
+
+  
+
+
+  
+
+  
+
 ```
-
----
-
-### 🛠️ `ls -la /opt/cyber_arsenal/`
-
-<div align="center">
-
-#### 🔴 Offensive & Exploitation
-![Burp Suite](https://shields.io)
-![Metasploit](https://shields.io)
-![Kali Linux](https://shields.io)
-![OWASP](https://shields.io)
-![SQLmap](https://shields.io)
-
-#### 🔵 Defensive, SIEM & Packet Analysis
-![Wireshark](https://shields.io)
-![Splunk](https://shields.io)
-![Fortinet](https://shields.io)
-![Linux](https://shields.io)
-
-#### 🟢 Scripting & Exploitation Code
-![Python](https://shields.io)
-![Bash](https://shields.io)
-![C++](https://shields.io)
-![PowerShell](https://shields.io)
-
-</div>
-
----
-
-### 📂 `tree ./featured_operations` (Interactive Dropdowns)
-
-<details>
-  <summary><b>🔓 [01] Automated Recon & Vulnerability Scanner (Click to Expand)</b></summary>
-  <br />
-  <blockquote>
-    <b>Tech Stack:</b> Python, Nmap, Subfinder, HTTPX<br />
-    <b>Summary:</b> Multi-threaded reconnaissance pipeline that enumerates subdomains, probes live web services, and flags exposed ports automatically.<br />
-    🔗 <a href="#">View Repository</a>
-  </blockquote>
-</details>
-
-<details>
-  <summary><b>🛡️ [02] Custom SIEM Detection Rules & Incident Playbooks (Click to Expand)</b></summary>
-  <br />
-  <blockquote>
-    <b>Tech Stack:</b> Sigma, Splunk SPL, PowerShell<br />
-    <b>Summary:</b> Detection engineering ruleset built to catch Kerberoasting, Pass-the-Hash, and suspicious C2 beaconing traffic.<br />
-    🔗 <a href="#">View Repository</a>
-  </blockquote>
-</details>
-
-<details>
-  <summary><b>🚩 [03] CTF Writeups & Exploit Archive (Click to Expand)</b></summary>
-  <br />
-  <blockquote>
-    <b>Platforms:</b> TryHackMe, Hack The Box, CyberTalents<br />
-    <b>Summary:</b> Step-by-step root walkthroughs, custom XOR/crypto decoders, and privilege escalation scripts.<br />
-    🔗 <a href="#">View Repository</a>
-  </blockquote>
-</details>
-
----
-
-### 📊 `./monitor_telemetry.sh`
-
-<div align="center">
-  <!-- HACKER GREEN GITHUB STATS -->
-  <img height="180em" src="https://vercel.app" />
-  <img height="180em" src="https://vercel.app" />
-</div>
-
-<div align="center">
-  <!-- ANIMATED STREAK STATS -->
-  <img src="https://demolab.com" alt="GitHub Streak" />
-</div>
-
-<br />
-
-<!-- ANIMATED ACTIVITY GRAPH -->
-<div align="center">
-  <img src="https://vercel.app" width="95%" />
-</div>
-
----
-
-### 🎯 `cat /var/log/live_ctf_badges.log`
-
-<div align="center">
-  <!-- LIVE TRYHACKME BADGE (Replace YOUR_THM_ID with your numeric TryHackMe User ID) -->
-  <img src="https://amazonaws.com" alt="TryHackMe Badge" />
-</div>
-
-<!-- ANIMATED FOOTER WAVE -->
-<div align="center">
-  <img src="https://vercel.app" width="100%" />
-</div>
