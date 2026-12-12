@@ -1,0 +1,57 @@
+name: Update profile telemetry
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"      # every 6 hours
+  workflow_dispatch:             # "Run workflow" button in the Actions tab
+  push:
+    branches: [main, master]
+    paths-ignore:
+      - "assets/generated/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-telemetry
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Stats, languages, streaks, heatmap, activity feed and repo cards.
+      # Uses the built-in token (public data). Optional: add a personal access token
+      # with `read:user` as a repo secret named STATS_TOKEN to include private contributions.
+      - name: Render stat cards
+        env:
+          GH_USER: ${{ github.repository_owner }}
+          GH_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python scripts/generate.py
+
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/generated/snake.svg
+            assets/generated/snake-dark.svg?palette=github-dark&color_snake=#00e5ff&color_dots=#0d1b2a,#0e4a63,#0f7a99,#00b8d9,#00e5ff
+
+      - name: Commit refreshed files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/generated
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+          else
+            git commit -m "chore: refresh profile telemetry"
+            git push
+          fi
